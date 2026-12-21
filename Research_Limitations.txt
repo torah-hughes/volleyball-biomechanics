@@ -1,0 +1,6 @@
+Preliminary single-video feasibility study.
+Eight approximate manual annotations.
+Anatomical leg identity not independently verified.
+Right knee not manually validated.
+2D measurements affected by camera perspective.
+Results do not establish clinical accuracy or injury risk.
