@@ -1,4 +1,4 @@
-# volleyball-biomechanics
+# Volleyball-Biomechanics
 
 Overview
 
